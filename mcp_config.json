@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "jetbrains": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/proxy.mjs"
+      ],
+      "env": {
+        "JETBRAINS_MCP_DATA_DIR": "${PLUGIN_DATA}"
+      }
+    }
+  }
+}
